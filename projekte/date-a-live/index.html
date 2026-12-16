@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Date A Live – Pixelblüte</title>
+<meta name="description" content="Fanseite zu Date A Live: alle Charaktere mit Beschreibung und Bildern, der Baum der Sephiroth und eine eigene Seite für Kurumi Tokisaki.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="dal.css">
+<script>try{if(localStorage.getItem('pixelbluete.sb')==='zu')document.documentElement.classList.add('sb-zu')}catch(e){}</script>
+</head>
+<body class="dal" data-root="../../" data-page="date-a-live">
+<aside id="sidebar" class="sb"></aside>
+
+<div class="main">
+  <header class="subnav">
+    <div class="wrap">
+      <b>DATE <span>A</span> LIVE</b>
+      <nav aria-label="Date A Live">
+        <a href="#start" aria-current="page">Übersicht</a>
+        <a href="#sephiroth">Sephiroth</a>
+        <a href="#charaktere">Charaktere</a>
+        <a class="k" href="kurumi/index.html">Kurumi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="dhero" id="start">
+      <canvas id="sky" aria-hidden="true"></canvas>
+      <div class="wrap" id="sephiroth">
+        <div>
+          <p class="jp" lang="ja">デート・ア・ライブ</p>
+          <h1>DATE <span>A</span> LIVE</h1>
+          <p class="lead">Wenn ein Geist in unsere Welt kommt, bebt der Raum. Die Armee will sie vernichten. Shido Itsuka hat einen anderen Plan: Er geht mit ihnen auf ein Date.</p>
+          <div class="cta">
+            <a class="dbtn" href="#charaktere">Alle Charaktere</a>
+            <a class="dbtn o" href="kurumi/index.html">Kurumi-Fanseite</a>
+          </div>
+          <p class="hint">Klick in den Himmel, um ein Raumbeben auszulösen. Rechts siehst du den Baum der Sephiroth: Jeder der zehn Geister hat dort seinen Platz. Klick auf einen Geist für sein Profil.</p>
+        </div>
+        <div class="tree" id="tree" role="group" aria-label="Baum der Sephiroth mit den zehn Geistern"></div>
+      </div>
+    </section>
+
+    <section class="dsec" id="story">
+      <div class="wrap">
+        <div class="two">
+          <div>
+            <h2>Worum geht's?</h2>
+            <p class="intro">Vor 30 Jahren hat ein gewaltiges Raumbeben die Mitte Eurasiens verwüstet. Seitdem erscheinen immer wieder Geister: Wesen aus einer anderen Welt, deren Ankunft ganze Stadtviertel zerstört. Die Spezialeinheit AST jagt sie mit High-Tech-Waffen. Die geheime Organisation Ratatoskr setzt dagegen auf Shido Itsuka, denn er kann die Kraft eines Geistes versiegeln, wenn der Geist ihm vertraut und ihn küsst.</p>
+            <ul class="steps" aria-label="So läuft ein Date ab">
+              <li><b>Raumbeben</b><span>Ein Geist taucht auf, die Stadt flieht in die Schutzräume.</span></li>
+              <li><b>Kontakt</b><span>Shido geht hin, Ratatoskr misst über die Fraxinus jede Stimmung.</span></li>
+              <li><b>Date</b><span>Die Crew stimmt über Shidos Antworten ab – oft mit Chaos.</span></li>
+              <li><b>Versiegeln</b><span>Vertrauen plus Kuss: Die Kraft geht auf Shido über.</span></li>
+            </ul>
+          </div>
+          <div class="big" aria-label="Zahlen zur Serie">
+            <div><b>22</b><span>Bände der Light Novel von Koushi Tachibana, illustriert von Tsunako (2011–2020)</span></div>
+            <div><b>5</b><span>Anime-Staffeln von 2013 bis 2024, dazu Filme und das Spin-off „Date A Bullet“</span></div>
+            <div><b>10</b><span>Geister, jeder mit einer Sephira, einem Decknamen und einem Engel</span></div>
+          </div>
+        </div>
+        <div class="orgs">
+          <div class="org" style="--c:#45c28a"><h3><i></i>Ratatoskr</h3><p>Geheime Organisation, die Geister retten statt töten will. Ihr Luftschiff Fraxinus schwebt unsichtbar über der Stadt, Kommandantin ist Kotori.</p></div>
+          <div class="org" style="--c:#5aa0ff"><h3><i></i>AST</h3><p>Anti-Spirit-Team der japanischen Selbstverteidigungsstreitkräfte. Magierinnen in CR-Units kämpfen mit Realizer-Technik gegen Geister.</p></div>
+          <div class="org" style="--c:#ff4f78"><h3><i></i>DEM Industries</h3><p>Weltkonzern, der die Realizer baut – und Geister jagt, um ihre Kräfte zu benutzen. An der Spitze steht Isaac Westcott.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dsec" id="charaktere">
+      <div class="wrap">
+        <h2>Charaktere</h2>
+        <p class="intro">Alle wichtigen Figuren mit Beschreibung und Bildern. Spoiler sind versteckt, bis du sie selbst aufklappst.</p>
+        <div class="tools">
+          <div class="chips" id="chips"></div>
+          <label class="find"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><input id="such" type="search" placeholder="Name, Engel, Deckname …" aria-label="Charaktere durchsuchen" autocomplete="off"></label>
+        </div>
+        <div class="grid" id="grid"></div>
+      </div>
+    </section>
+
+    <section class="dsec kband">
+      <div class="wrap">
+        <div>
+          <h2>Kurumi Tokisaki</h2>
+          <p>Mein Lieblingscharakter bekommt eine eigene Seite: die Zafkiel-Uhr mit allen zwölf Kugeln zum Ausprobieren, Zeitstopp, Klone, Effekte und eine große Galerie.</p>
+          <a class="dbtn" href="kurumi/index.html">Zur Kurumi-Fanseite</a>
+        </div>
+        <svg class="mini" viewBox="-110 -110 220 220" aria-hidden="true">
+          <circle r="104" fill="#2a0309" stroke="#d8b46a" stroke-width="6"/>
+          <g id="miniTicks" fill="#d8b46a"></g>
+          <line id="miniH" y2="-52" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+          <line id="miniM" y2="-78" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+          <line id="miniS" y2="-86" stroke="#ff4f78" stroke-width="2"/>
+          <circle r="7" fill="#d8b46a"/>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dfoot">
+    <div class="wrap">
+      <p><b>Inoffizielle Fanseite.</b> Date A Live © Koushi Tachibana, Tsunako / KADOKAWA. Anime-Bilder werden direkt aus dem <a href="https://date-a-live.fandom.com/wiki/Date_A_Live_Wiki">Date A Live Wiki</a> angezeigt, nicht kopiert. Cosplay-Fotos stammen von <a href="https://commons.wikimedia.org/wiki/Category:Cosplay_of_Date_A_Live">Wikimedia Commons</a>; Fotograf und Lizenz stehen bei jedem Bild.</p>
+      <p>Beschreibungen selbst geschrieben. <a href="../../" data-home>Zurück zu Pixelblüte</a></p>
+    </div>
+  </footer>
+</div>
+
+<dialog class="dlg" id="dlg" aria-labelledby="dlgName"></dialog>
+
+<script src="../../projekte.js"></script>
+<script src="../../site.js"></script>
+<script src="daten.js"></script>
+<script src="bilder.js"></script>
+<script src="dal.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kurumi Tokisaki – Date A Live – Pixelblüte</title>
+<meta name="description" content="Fanseite für Kurumi Tokisaki aus Date A Live: Zafkiel-Uhr mit allen zwölf Kugeln zum Ausprobieren, Effekte, Profil und große Galerie.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Dela+Gothic+One&family=Shippori+Mincho:wght@700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../dal.css">
+<link rel="stylesheet" href="kurumi.css">
+<script>try{if(localStorage.getItem('pixelbluete.sb')==='zu')document.documentElement.classList.add('sb-zu')}catch(e){}</script>
+</head>
+<body class="dal kurumi" data-root="../../../" data-page="date-a-live">
+<aside id="sidebar" class="sb"></aside>
+
+<div class="main">
+  <header class="subnav">
+    <div class="wrap">
+      <b>KURUMI</b>
+      <nav aria-label="Date A Live">
+        <a href="../index.html">Übersicht</a>
+        <a href="../index.html#charaktere">Charaktere</a>
+        <a class="k" href="#start" aria-current="page">Kurumi</a>
+        <a href="#galerie">Galerie</a>
+      </nav>
+      <button class="ton" id="ton" type="button" aria-pressed="false">Ton aus</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="khero" id="start">
+      <canvas id="blueten" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <div>
+          <p class="lbl">Geist Nr. 3 · Binah · Deckname „Nightmare“</p>
+          <h1>Kurumi Tokisaki</h1>
+          <p class="jp" lang="ja">時崎狂三</p>
+          <p class="lead">Höflich, elegant und der gefährlichste Geist von allen. Klick auf eine Ziffer der Uhr und feuer eine von Zafkiels zwölf Kugeln ab.</p>
+          <div class="cta">
+            <a class="dbtn" href="#kugeln">Alle zwölf Kugeln</a>
+            <a class="dbtn o" href="#galerie">Zur Galerie</a>
+          </div>
+        </div>
+        <div class="uhr" id="uhr"></div>
+      </div>
+    </section>
+
+    <section class="dsec" id="profil">
+      <div class="wrap prof">
+        <div>
+          <h2>Profil</h2>
+          <dl class="kfacts">
+            <div><dt>Deckname</dt><dd>Nightmare</dd></div>
+            <div><dt>Geist Nummer</dt><dd>3 · Binah</dd></div>
+            <div class="hot"><dt>Engel</dt><dd>Zafkiel</dd></div>
+            <div><dt>Astral Dress</dt><dd>Elohim</dd></div>
+            <div><dt>Geburtstag</dt><dd>10. Juni</dd></div>
+            <div><dt>Größe</dt><dd>157 cm</dd></div>
+            <div><dt>Stimme (Japan)</dt><dd>Asami Sanada</dd></div>
+            <div><dt>Lachen</dt><dd>Kihihihi</dd></div>
+          </dl>
+        </div>
+        <div class="ptext">
+          <h3>Aussehen</h3>
+          <p>Schwarze Haare in ungleich langen Zwillingszöpfen, ein rotes und ein goldenes Auge. Das goldene ist ein Ziffernblatt, dessen Zeiger zeigen, wie viel Zeit sie noch hat. Ihr Astral Dress „Elohim“ ist ein rot-schwarzes Gothic-Lolita-Kleid.</p>
+          <h3>Charakter</h3>
+          <p>Kurumi spricht immer betont höflich und wirkt wie eine Dame aus gutem Haus. Hinter dem Lächeln steckt eine Strategin, die jeden Schritt plant und keine Skrupel hat, Menschen zu töten, die sie für schlecht hält. Gleichzeitig hat sie ihren ganz eigenen Sinn für Gerechtigkeit.</p>
+          <h3>Ihr Auftritt</h3>
+          <p>Sie kommt als neue Schülerin in Shidos Klasse und stellt sich gleich mit dem Satz vor, sie sei ein Geist. Ihr erstes Ziel ist Shido selbst: Sie will die Kräfte, die er versiegelt hat.</p>
+          <details class="sp"><summary>Spoiler: Kurumis Vergangenheit</summary><p>Kurumi wurde vor Jahren von Phantom zum Geist gemacht, im Glauben, damit Gutes zu tun. Später erfährt sie, dass die „Monster“, die sie jagte, Menschen waren, darunter ihre beste Freundin. Seitdem will sie 30 Jahre in die Vergangenheit reisen und den ersten Geist töten, bevor er überhaupt erscheint.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="dsec" id="kugeln">
+      <div class="wrap">
+        <h2>Die zwölf Kugeln von Zafkiel</h2>
+        <p class="intro">Zafkiel ist eine riesige Uhr mit einer Steinschlosspistole und einer Muskete. Jede Ziffer steht für eine Kugel mit hebräischem Namen. Um sie abzufeuern, braucht Kurumi Zeit, und die nimmt sie anderen. Probier jede Kugel aus: Die Seite reagiert.</p>
+        <div class="kugeln" id="kugelListe"></div>
+      </div>
+    </section>
+
+    <section class="dsec stadt" id="stadt">
+      <div class="feld" aria-hidden="true" id="feld"></div>
+      <div class="wrap">
+        <div>
+          <h2>Die Stadt der fressenden Zeit</h2>
+          <p>Kurumis Schatten kann sich über ganze Viertel ausbreiten. Wer darin steht, wird schwach, weil sie ihm Lebenszeit entzieht. Das ist die Zeit, die sie für ihre Kugeln braucht. Beweg die Maus über diesen Bereich: Der Schatten frisst die Ziffern.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="dsec" id="galerie">
+      <div class="wrap">
+        <h2>Galerie</h2>
+        <p class="intro">Anime-Szenen und Light-Novel-Bilder aus dem Date A Live Wiki, dazu frei lizenzierte Cosplay-Fotos von Wikimedia Commons. Klick ein Bild an, um es groß zu sehen. Mit den Pfeiltasten blätterst du.</p>
+        <div class="chips gtabs" id="gtabs">
+          <button type="button" data-g="alle" aria-pressed="true">Alle</button>
+          <button type="button" data-g="wiki" aria-pressed="false">Anime &amp; Light Novel</button>
+          <button type="button" data-g="commons" aria-pressed="false">Cosplay</button>
+        </div>
+        <div class="masonry" id="masonry"></div>
+        <div class="mehrbtn"><button class="dbtn o" type="button" id="mehr">Mehr Bilder laden</button></div>
+      </div>
+    </section>
+
+    <section class="dsec" id="bullet">
+      <div class="wrap bullet">
+        <div>
+          <h2>Date A Bullet</h2>
+          <p>Kurumi hat ihre eigene Spin-off-Reihe, geschrieben von Yuichiro Higashide und illustriert von NOCO. Eine Kurumi ohne Erinnerungen erwacht darin in der Nachbarwelt und kämpft gegen die geheimnisvolle White Queen. 2020 kamen zwei Anime-Filme dazu.</p>
+        </div>
+        <p><a class="dbtn" href="../index.html#charaktere">Alle anderen Charaktere</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dfoot">
+    <div class="wrap">
+      <p><b>Inoffizielle Fanseite.</b> Date A Live © Koushi Tachibana, Tsunako / KADOKAWA. Anime-Bilder werden direkt aus dem <a href="https://date-a-live.fandom.com/wiki/Kurumi_Tokisaki">Date A Live Wiki</a> angezeigt, nicht kopiert. Cosplay-Fotos stammen von <a href="https://commons.wikimedia.org/wiki/Category:Cosplay_of_Kurumi_Tokisaki">Wikimedia Commons</a>; Fotograf und Lizenz stehen bei jedem Bild.</p>
+      <p>Texte und Effekte selbst gemacht. <a href="../index.html">Zurück zur Date-A-Live-Übersicht</a></p>
+    </div>
+  </footer>
+</div>
+
+<div id="fx" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="blitz" id="blitz" aria-hidden="true"></div>
+<div class="banner" id="banner" role="status"><b id="bannerJp"></b><span id="bannerName"></span></div>
+<div class="auge" id="auge" aria-hidden="true"></div>
+<dialog class="lb" id="lb" aria-label="Bild groß"></dialog>
+
+<script src="../../../projekte.js"></script>
+<script src="../../../site.js"></script>
+<script src="../bilder.js"></script>
+<script src="kurumi.js"></script>
+</body>
+</html>
