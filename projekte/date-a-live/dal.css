@@ -1,6 +1,8 @@
 /* Date A Live – Design für die Fanseite (Übersicht + Kurumi) */
 body.dal{--bg:#0e0a12;--bg2:#17111d;--ink:#f3eef6;--mute:#b9adc4;--line:#ffffff1c;--acc:#ff4f78;--gold:#d8b46a;background:var(--bg);color:var(--ink)}
 body.dal .main{background:var(--bg)}
+/* Pixelblüte-Leiste behält ihre eigenen Farben */
+.dal .sb,.dal .topbar{--ink:#0e1a33}
 .dal h1,.dal h2,.dal h3{font-family:"Dela Gothic One","Zen Kaku Gothic New",sans-serif;font-weight:400;line-height:1.06}
 .dal a{color:inherit}
 .dal :focus-visible{outline:3px solid var(--acc);outline-offset:3px}
