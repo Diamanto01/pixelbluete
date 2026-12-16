@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixelblüte</title>
+<meta name="description" content="Pixelblüte: meine Website-Projekte, jedes mit eigener Seite.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem('pixelbluete.sb')==='zu')document.documentElement.classList.add('sb-zu')}catch(e){}</script>
+</head>
+<body data-root="./" data-page="">
+<aside id="sidebar" class="sb"></aside>
+
+<div class="main">
+<main>
+  <section class="hero">
+    <svg class="scene" id="scene" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+      <defs>
+        <radialGradient id="glare"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".22" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+        <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#174fae"/><stop offset="1" stop-color="#2f7ad8"/></linearGradient>
+        <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#25594c"/><stop offset="1" stop-color="#143a33"/></linearGradient>
+        <g id="pf"><circle cx="-14" cy="18" r="100" fill="#c3d5ef"/><circle r="100" fill="#fff"/></g>
+      </defs>
+
+      <!-- Sonne -->
+      <circle cx="1395" cy="210" r="230" fill="url(#glare)"/>
+      <circle cx="1395" cy="210" r="44" fill="#fff"/>
+
+      <!-- hohe Schleierwolken -->
+      <g fill="#fff">
+        <ellipse cx="620" cy="560" rx="200" ry="7" opacity=".4"/>
+        <ellipse cx="760" cy="590" rx="120" ry="5" opacity=".35"/>
+        <ellipse cx="420" cy="610" rx="150" ry="6" opacity=".3"/>
+      </g>
+
+      <!-- große Sommerwolke, von unten nach oben -->
+      <g>
+        <use href="#pf" transform="translate(960 650) scale(.7)"/>
+        <use href="#pf" transform="translate(1040 630) scale(.9)"/>
+        <use href="#pf" transform="translate(1150 620) scale(1.1)"/>
+        <use href="#pf" transform="translate(1270 625) scale(1)"/>
+        <use href="#pf" transform="translate(1380 640) scale(.9)"/>
+        <use href="#pf" transform="translate(1470 650) scale(.7)"/>
+        <use href="#pf" transform="translate(985 600) scale(.3)"/>
+        <use href="#pf" transform="translate(1010 560) scale(.55)"/>
+        <use href="#pf" transform="translate(1090 535) scale(.8)"/>
+        <use href="#pf" transform="translate(1200 520) scale(.95)"/>
+        <use href="#pf" transform="translate(1310 530) scale(.85)"/>
+        <use href="#pf" transform="translate(1400 550) scale(.6)"/>
+        <use href="#pf" transform="translate(1420 500) scale(.3)"/>
+        <use href="#pf" transform="translate(1035 500) scale(.28)"/>
+        <use href="#pf" transform="translate(1060 450) scale(.45)"/>
+        <use href="#pf" transform="translate(1130 430) scale(.7)"/>
+        <use href="#pf" transform="translate(1230 410) scale(.8)"/>
+        <use href="#pf" transform="translate(1330 425) scale(.65)"/>
+        <use href="#pf" transform="translate(1400 450) scale(.4)"/>
+        <use href="#pf" transform="translate(1385 380) scale(.28)"/>
+        <use href="#pf" transform="translate(1080 395) scale(.25)"/>
+        <use href="#pf" transform="translate(1120 340) scale(.4)"/>
+        <use href="#pf" transform="translate(1180 320) scale(.6)"/>
+        <use href="#pf" transform="translate(1270 305) scale(.62)"/>
+        <use href="#pf" transform="translate(1350 330) scale(.45)"/>
+        <use href="#pf" transform="translate(1360 280) scale(.25)"/>
+        <use href="#pf" transform="translate(1150 290) scale(.22)"/>
+        <use href="#pf" transform="translate(1200 240) scale(.45)"/>
+        <use href="#pf" transform="translate(1260 215) scale(.5)"/>
+        <use href="#pf" transform="translate(1320 240) scale(.38)"/>
+        <use href="#pf" transform="translate(1240 165) scale(.34)"/>
+        <use href="#pf" transform="translate(1290 172) scale(.3)"/>
+      </g>
+
+      <!-- kleine Wolken links, ziehen langsam -->
+      <g class="drift">
+        <use href="#pf" transform="translate(110 630) scale(.4)"/>
+        <use href="#pf" transform="translate(180 622) scale(.5)"/>
+        <use href="#pf" transform="translate(250 636) scale(.35)"/>
+        <use href="#pf" transform="translate(520 645) scale(.28)"/>
+        <use href="#pf" transform="translate(570 640) scale(.34)"/>
+      </g>
+
+      <!-- Vögel -->
+      <g fill="none" stroke="#0e1a33" stroke-width="2.5" stroke-linecap="round" opacity=".75">
+        <path d="M1000 380q7-7 14 0q7-7 14 0"/>
+        <path d="M1040 358q6-6 12 0q6-6 12 0"/>
+        <path d="M1062 396q5-5 10 0q5-5 10 0"/>
+      </g>
+
+      <!-- Meer -->
+      <rect y="655" width="1440" height="245" fill="url(#sea)"/>
+      <rect y="655" width="1440" height="3" fill="#fff" opacity=".55"/>
+      <g fill="#fff" opacity=".5">
+        <rect x="620" y="680" width="70" height="3" rx="1.5"/><rect x="760" y="700" width="40" height="3" rx="1.5"/>
+        <rect x="880" y="688" width="90" height="3" rx="1.5"/><rect x="980" y="725" width="50" height="3" rx="1.5"/>
+        <rect x="700" y="745" width="60" height="3" rx="1.5"/><rect x="300" y="700" width="50" height="3" rx="1.5"/>
+        <rect x="120" y="730" width="80" height="3" rx="1.5"/><rect x="420" y="760" width="40" height="3" rx="1.5"/>
+      </g>
+
+      <!-- Hügel mit Torii -->
+      <path d="M1040 900C1090 800 1160 730 1250 700C1320 680 1390 674 1440 676V900Z" fill="url(#hill)"/>
+      <path d="M1040 900C1090 800 1160 730 1250 700C1320 680 1390 674 1440 676" fill="none" stroke="#3f8068" stroke-width="5"/>
+      <g transform="translate(1330 686)">
+        <rect x="-36" y="-86" width="10" height="86" fill="#e63b2e"/>
+        <rect x="26" y="-86" width="10" height="86" fill="#e63b2e"/>
+        <rect x="-36" y="-86" width="4" height="86" fill="#b2261c"/>
+        <rect x="26" y="-86" width="4" height="86" fill="#b2261c"/>
+        <rect x="-48" y="-68" width="96" height="8" fill="#e63b2e"/>
+        <rect x="-3" y="-84" width="6" height="16" fill="#e63b2e"/>
+        <rect x="-56" y="-90" width="112" height="7" fill="#e63b2e"/>
+        <path d="M-64-90Q0-84 64-90L68-101Q0-94-68-101Z" fill="#1d1a22"/>
+      </g>
+
+      <!-- Gras vorne -->
+      <path d="M0 900V822C200 806 400 814 600 830C780 844 920 862 1000 884L1030 900Z" fill="#123a33"/>
+      <g fill="#123a33">
+        <path d="M40 824l8-40 6 38zM110 816l12-52 4 50zM190 812l6-34 9 34zM290 812l10-46 5 46zM380 818l7-30 8 30zM480 824l11-42 3 42zM600 832l8-34 7 34zM720 842l9-38 5 38z"/>
+      </g>
+      <g fill="#2a6153"><path d="M116 816l6-30 3 30zM296 812l6-28 3 28zM486 824l6-26 2 26z"/></g>
+
+      <!-- Strommast und Leitungen -->
+      <g fill="#14233f">
+        <rect x="930" y="120" width="14" height="770"/>
+        <rect x="876" y="160" width="122" height="8" rx="2"/>
+        <rect x="888" y="202" width="98" height="7" rx="2"/>
+        <rect x="880" y="148" width="6" height="12"/><rect x="988" y="148" width="6" height="12"/>
+        <rect x="892" y="191" width="6" height="11"/><rect x="976" y="191" width="6" height="11"/>
+      </g>
+      <g fill="none" stroke="#14233f" stroke-width="2.4">
+        <path d="M991 150Q1220 250 1440 232"/>
+        <path d="M979 193Q1220 290 1440 286"/>
+        <path d="M883 150Q520 140 0 -40"/>
+        <path d="M895 193Q520 190 0 10"/>
+      </g>
+    </svg>
+
+    <div class="wrap">
+      <div class="title">
+        <span class="tate" lang="ja">ピクセルブリューテ</span>
+        <div>
+          <h1>Pixelblüte</h1>
+          <p class="lead">Meine Website-Projekte. Jedes bekommt hier seine eigene Seite, und links im Panel findest du sie alle.</p>
+          <div class="cta">
+            <a class="btn" href="#projekte">Projekte ansehen</a>
+            <a class="btn ghost" id="neuestes" href="#projekte">Neuestes Projekt</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="projekte">
+    <div class="wrap">
+      <div class="head">
+        <h2>Projekte</h2>
+        <p><b id="anzahl">0 Projekte</b> bis jetzt. Klick auf eins, um zu seiner Seite zu kommen.</p>
+      </div>
+      <div class="cards" id="projektliste"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <b>Pixelblüte</b>
+    <a href="#projekte">Projekte</a>
+    <span>© 2026</span>
+  </div>
+</footer>
+</div>
+
+<script src="projekte.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

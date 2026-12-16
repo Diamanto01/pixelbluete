@@ -1,0 +1,4 @@
+# Einstellungen für GitHub Pages: diese Dateien kommen nicht auf die Website.
+exclude:
+  - README.md
+  - neues-projekt.py

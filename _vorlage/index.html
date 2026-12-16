@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITEL}} – Pixelblüte</title>
+<meta name="description" content="{{KURZ}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../../style.css">
+<script>try{if(localStorage.getItem('pixelbluete.sb')==='zu')document.documentElement.classList.add('sb-zu')}catch(e){}</script>
+</head>
+<body data-root="../../" data-page="{{SLUG}}">
+<aside id="sidebar" class="sb"></aside>
+
+<div class="main">
+  <header class="pban">
+    <div class="sky" data-wolken="{{SLUG}}"></div>
+    <div class="wrap">
+      <a class="back" href="../../" data-home>← Zur Startseite</a>
+      <span class="chip" id="status">Geplant</span>
+      <h1>{{TITEL}}</h1>
+      <p class="lead">{{KURZ}}</p>
+    </div>
+  </header>
+
+  <main class="wrap content">
+<!-- ================= DEIN INHALT =================
+     Alles zwischen hier und "ENDE DEIN INHALT" gehört dir.
+     Lösch den Platzhalter-Kasten und schreib zum Beispiel:
+       <h2>Eine Überschrift</h2>
+       <p>Ein Absatz Text.</p>
+       <img src="bild.jpg" alt="Was auf dem Bild ist">   (das Bild in diesen Ordner legen)
+-->
+    <section class="platz">
+      <h2>Hier entsteht gerade etwas</h2>
+      <p>Diese Seite ist noch leer. Bald steht hier, worum es bei „{{TITEL}}“ geht.</p>
+    </section>
+<!-- ================= ENDE DEIN INHALT ================= -->
+  </main>
+
+  <nav class="wrap pnav" id="pnav" aria-label="Weitere Projekte"></nav>
+
+  <footer class="foot">
+    <div class="wrap">
+      <b>Pixelblüte</b>
+      <a href="../../" data-home>Startseite</a>
+      <span>© 2026</span>
+    </div>
+  </footer>
+</div>
+
+<script src="../../projekte.js"></script>
+<script src="../../site.js"></script>
+</body>
+</html>
